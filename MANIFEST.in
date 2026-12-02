@@ -1,0 +1,6 @@
+include tools/export_data.py tools/export_reference.R
+recursive-include tests *.py *.json *.bin.gz
+include benchmarks/README.md benchmarks/listing1.py benchmarks/check_listing1.py benchmarks/listing1_reference.R
+include benchmarks/results/listing1/pilot.json benchmarks/results/listing1/parity.json
+include benchmarks/hoffman2/listing1.sbatch
+include benchmarks/results/listing1/manuscript.json benchmarks/results/listing1/slurm-3809444.txt

@@ -1,0 +1,12 @@
+{
+  "r_package": "1.2.1",
+  "shared_emulator_draws": 20,
+  "held_out_field_values": 9360,
+  "max_abs_known_design_rmse_difference": 7.632783294297951e-17,
+  "max_abs_offline_mean_difference": 3.0126790098172762e-05,
+  "rms_offline_mean_difference": 1.2797817977965402e-06,
+  "max_abs_offline_sd_difference": 3.432578538742348e-06,
+  "rms_offline_sd_difference": 2.8247897850289084e-07,
+  "r_log_density_change": -2.1202310395930226,
+  "python_log_density_change": -2.1202336519222627
+}

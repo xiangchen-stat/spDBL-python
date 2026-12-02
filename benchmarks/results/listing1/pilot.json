@@ -1,0 +1,109 @@
+{
+  "profile": "pilot",
+  "dataset": {
+    "training_runs": 40,
+    "validation_runs": 10,
+    "observed_sites": 36,
+    "time_steps": 26
+  },
+  "settings": {
+    "draws": [
+      0
+    ],
+    "chains": 4,
+    "iter_warmup": 100,
+    "iter_sampling": 100,
+    "draws_per_emulator": 200,
+    "seed": 1,
+    "mode_starts": 20,
+    "parallel_draws": 1
+  },
+  "emulator_draws_prepared": 20,
+  "checkpoint_dir": null,
+  "seconds": {
+    "prepare_and_validate": 0.24049233295954764,
+    "calibrate_and_recover": 26.278618875076063
+  },
+  "validation": {
+    "rmse_known_design_by_run": [
+      0.06675821424519754,
+      0.02743278053335723,
+      0.036744767520465536,
+      0.06880727854708053,
+      0.15753552598562115,
+      0.07042994087881298,
+      0.07003120813795949,
+      0.021660064077298462,
+      0.19566434258347373,
+      0.016469671641111155
+    ],
+    "rmse_offline_design_by_run": [
+      0.1609347540255869,
+      0.03438482997982968,
+      0.06954842561351887,
+      0.4157491845731262,
+      0.2401057990970025,
+      0.6945904629527259,
+      0.08632307418563856,
+      0.07302068585424484,
+      0.4736989633649759,
+      0.017474921280464906
+    ],
+    "offline_rmse": 0.3134251361993392,
+    "offline_95pct_coverage": 0.9651709401709402
+  },
+  "retained_samples": 200,
+  "field_shape": [
+    200,
+    26,
+    36
+  ],
+  "parameter_order": [
+    "eta1",
+    "eta2",
+    "alpha1",
+    "alpha2",
+    "alpha3"
+  ],
+  "parameters": {
+    "mean": [
+      2.9732430999628874,
+      0.30540193087279827,
+      0.0,
+      0.10465090015132232,
+      0.0
+    ],
+    "lower": [
+      2.9168597060606305,
+      0.26180025557847697,
+      0.0,
+      0.09768694654762439,
+      0.0
+    ],
+    "upper": [
+      3.0507398668465067,
+      0.32010088343622306,
+      0.0,
+      0.11245597550445448,
+      0.0
+    ]
+  },
+  "diagnostics": {
+    "divergences": 0,
+    "treedepth_hits": 0,
+    "max_rhat": 1.03824,
+    "min_bulk_ess": 168.067,
+    "min_tail_ess": 200.0
+  },
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.11.11",
+    "spdbl": "0.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "cmdstanpy": "1.3.2",
+    "cmdstan": "2.40",
+    "implementation_sha256": "631b1f42fad98b7765233b13bc0848a90867ade1e230d381318874807437ff34",
+    "dataset_sha256": "15706e1290217f02220e1289d7ffcdbbaf2aeae70d5934639559d57579d4b103"
+  }
+}

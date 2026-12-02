@@ -1,0 +1,5 @@
+JobID|JobName|State|ExitCode|Partition|AllocCPUS|Elapsed|Start|End|NodeList|MaxRSS|TotalCPU
+3809444|spdbl-py-list1|COMPLETED|0:0|pi_shared|20|00:26:03|2026-12-02T10:18:55|2026-12-02T10:44:58|n1149||05:13:20
+3809444.batch|batch|COMPLETED|0:0||20|00:26:03|2026-12-02T10:18:55|2026-12-02T10:44:58|n1149|6616560K|05:13:20
+3809444.extern|extern|COMPLETED|0:0||20|00:26:03|2026-12-02T10:18:55|2026-12-02T10:44:58|n1149|0|00:00.001
+ActiveFeatures=intel-xeon6-6736P,pi_lstixrud,pi_shared,cpu
