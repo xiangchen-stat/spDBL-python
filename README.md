@@ -2,7 +2,13 @@
 
 Fit a dynamic Bayesian emulator to spatial simulator runs, predict fields at new parameter inputs, and calibrate simulator parameters to noisy field observations. This native Python implementation follows the spDBL R package at version 1.2.1 (commit `4fb1a4f`). NumPy and SciPy handle emulation. Calibration uses the two Stan programs distributed with the R package.
 
-## Install from this directory
+## Install version 1.2.0
+
+```sh
+python -m pip install "spdbl @ git+https://github.com/xiangchen-stat/spDBL-python.git@v1.2.0"
+```
+
+For development, clone the repository and install from its root directory.
 
 ```sh
 python -m pip install -e .
