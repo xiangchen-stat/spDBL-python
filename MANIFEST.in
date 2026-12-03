@@ -4,3 +4,5 @@ include benchmarks/README.md benchmarks/listing1.py benchmarks/check_listing1.py
 include benchmarks/results/listing1/pilot.json benchmarks/results/listing1/parity.json
 include benchmarks/hoffman2/listing1.sbatch
 include benchmarks/results/listing1/manuscript.json benchmarks/results/listing1/slurm-3809444.txt
+include vignettes/*.ipynb
+include vignettes/data/calibration-truth.npz

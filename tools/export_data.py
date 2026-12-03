@@ -41,3 +41,9 @@ if __name__ == "__main__":
         true_eta=d["truth"]["eta"],
         **field,
     )
+    np.savez_compressed(
+        ROOT / "vignettes/data/calibration-truth.npz",
+        time=d["time"],
+        tau2=d["truth"]["tau2"],
+        u=d["truth"]["u"],
+    )

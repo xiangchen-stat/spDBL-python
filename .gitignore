@@ -8,4 +8,5 @@ dist/
 .ruff_cache/
 /benchmarks/.cache/
 /benchmarks/results/listing1/checkpoints/
-/calibration-checkpoints/
+calibration-checkpoints/
+.ipynb_checkpoints/

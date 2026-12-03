@@ -23,6 +23,25 @@ python -c "import cmdstanpy; cmdstanpy.install_cmdstan(version='2.40.0')"
 
 For an existing installation, set the `CMDSTAN` environment variable to the CmdStan directory.
 
+## Python vignettes
+
+The four Jupyter notebooks include worked examples and their saved Python outputs. Each runs independently with spDBL 1.2.0.
+
+| Notebook | Worked example |
+| --- | --- |
+| [PDE emulation](vignettes/emulation.ipynb) | Predict 10 held-out runs on a 10 × 10 grid. Compare spatial maps, intervals for conditional means and intervals for new field values. |
+| [Field-data calibration](vignettes/calibration.ipynb) | Validate the offline emulator, run the 500-draw single-transition example and plot parameter, discrepancy and field recovery. |
+| [Calibration details](vignettes/calibration-details.ipynb) | Trace the two GPs through the field-data likelihood, verify a variance decomposition and predict at held-out sites and off-grid coordinates. |
+| [Model comparison](vignettes/model-comparison.ipynb) | Compare four regressions by analytical WAIC, check against 4,000 posterior draws and reproduce the score with ArviZ. |
+
+To run the notebooks, clone the default branch and launch JupyterLab from the repository root in the same Python environment as spDBL. The two calibration notebooks also use the CmdStan installation described above. The optional ArviZ check uses its 0.x API.
+
+```sh
+python -m pip install jupyterlab matplotlib
+python -m pip install "arviz>=0.18,<1"  # optional
+python -m jupyterlab vignettes
+```
+
 ## Reproduce the R emulation example
 
 ```python
