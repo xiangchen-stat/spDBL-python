@@ -1,6 +1,13 @@
 # spDBL for Python
 
-Fit a dynamic Bayesian emulator to spatial simulator runs, predict fields at new parameter inputs, and calibrate simulator parameters to noisy field observations. This native Python implementation follows the spDBL R package at version 1.2.1 (commit `4fb1a4f`). NumPy and SciPy handle emulation. Calibration uses the two Stan programs distributed with the R package.
+## Overview
+
+spDBL is a native Python package for Bayesian emulation and calibration of spatiotemporal mechanistic models. The bundled epidemic example illustrates both tasks. Given simulator runs at known parameter values, what would the infection map look like at a new setting? Given noisy observations of infections, which parameter values are consistent with the data?
+
+- **Emulation** learns from saved simulator runs. A Gaussian process interpolates across parameter settings, while a matrix-variate state-space model follows the field through time and across spatial blocks. NumPy and SciPy compute the emulator's posterior updates in closed form.
+- **Calibration** uses the emulator to infer unknown simulator parameters from field observations. The model accounts for spatial discrepancy that evolves over time and for measurement noise. Stan samples the parameter posterior conditional on each emulator draw, so calibration can proceed without rerunning the simulator.
+
+The Python implementation follows version 1.2.1 of the original R package and uses its two Stan calibration programs. [R repository](https://github.com/xiangchen-stat/spDBL) · [Reference commit](https://github.com/xiangchen-stat/spDBL/tree/4fb1a4f)
 
 ## Install version 1.2.0
 
@@ -113,6 +120,11 @@ The tests compare both covariance models against saved R results, including inte
 
 `tools/export_reference.R` regenerates the reference outputs using the installed R package at version 1.2.1 and jsonlite. `tools/export_data.py` converts the bundled examples from a reference checkout at `spDBL/` using the development dependency `rdata`. The Python package installs and runs independently of that checkout.
 
-The method is described by Banerjee, Chen, Frankenburg and Zhou (2025). The Python implementation, example data and Stan programs carry the upstream MIT license. [Method paper](https://jmlr.org/papers/v26/22-0896.html) · [R package at the reference commit](https://github.com/xiangchen-stat/spDBL/tree/4fb1a4f)
+The Python implementation, example data and Stan programs carry the upstream MIT license.
 
 The manuscript's Listing 1 has a full-data pilot, a manuscript-length runner, and a same-draw comparison against the R implementation. [Benchmark commands and results](benchmarks/README.md)
+
+## References
+
+- Banerjee, S., Chen, X., Frankenburg, I., and Zhou, D. (2025). Dynamic Bayesian Learning for Spatiotemporal Mechanistic Models. *Journal of Machine Learning Research*, 26(146), 1–43. [Article and BibTeX](https://jmlr.org/papers/v26/22-0896.html)
+- Chen, X., and Banerjee, S. *spDBL: Dynamic Bayesian Learning for Spatiotemporal Mechanistic Models*. R package. [CRAN DOI](https://doi.org/10.32614/CRAN.package.spDBL) · [R function reference](https://xiangchen-stat.github.io/spDBL/reference/index.html)
